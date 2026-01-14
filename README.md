@@ -1,6 +1,8 @@
-# Robot Voice System
+# Robot Voice Project
 
-A comprehensive voice-controlled robotics system featuring an Android TTS server and specialized development agents.
+**Embedded Robotics Voice Control System**
+
+A comprehensive voice-controlled robotics system featuring an Android TTS REST API server and Microchip microcontroller integration.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Platform: Android](https://img.shields.io/badge/platform-Android%208%2B-green.svg)](https://www.android.com/)
@@ -8,9 +10,40 @@ A comprehensive voice-controlled robotics system featuring an Android TTS server
 
 ---
 
-## Overview
+## Quick Start
 
-The robot_voice project transforms an Android device into a network-accessible Thai text-to-speech server that integrates with Microchip-based robot controllers. It provides a complete development ecosystem with specialized AI agents for system architecture, firmware development, audio processing, hardware design, quality assurance, and safety.
+### Option 1: Android TTS Server (Recommended)
+
+```bash
+# Build Android app
+cd android && ./gradlew assembleDebug
+
+# Install on device
+adb install app/build/outputs/apk/debug/app-debug.apk
+
+# Start service from app
+# Send test request
+curl -X POST http://<device-ip>:8080/api/tts/speak -d '{"text":"สวัสดี"}'
+```
+
+### Option 2: ESP32 Integration
+
+```bash
+# Open scripts/esp32_integration.ino in Arduino IDE
+# Configure WiFi and TTS server IP
+# Upload to ESP32
+# Control robot with voice feedback
+```
+
+---
+
+## Project Overview
+
+The robot_voice project provides a complete voice control solution for robotics:
+
+1. **Android TTS REST API Server** - Network-accessible Thai text-to-speech service
+2. **Microchip Integration** - Embedded controller integration examples
+3. **Cross-Platform Clients** - Python, ESP32, and more
 
 ---
 
