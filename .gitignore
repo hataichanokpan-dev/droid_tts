@@ -1,0 +1,188 @@
+# ============================================
+# robot_voice - Project Git Ignore
+# ============================================
+
+# ============================================
+# Android / Gradle
+# ============================================
+*.iml
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+.gradle/
+local.properties
+.externalNativeBuild
+.cxx/
+*.hprof
+
+# Android Studio
+.idea/
+*.nav
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============================================
+# Build Outputs
+# ============================================
+android/app/build/
+android/app/release/
+android/.gradle/
+android/captures/
+android/external-native-build/
+
+# Signing files (NEVER commit these)
+*.jks
+*.keystore
+release.keystore
+
+# ============================================
+# Embedded / Firmware
+# ============================================
+*.o
+*.elf
+*.hex
+*.map
+*.lss
+*.sym
+build/
+dist/
+*.tmp
+
+# Microchip specific
+*.mcp
+*.mcw
+*.dbk
+nbproject/
+*.workspace
+
+# ============================================
+# IDE & Editors
+# ============================================
+.vscode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.nova/
+*.sublime-workspace
+
+# Vim
+*.un~
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.dir-locals.el
+
+# ============================================
+# OS Specific
+# ============================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# Logs & Databases
+# ============================================
+*.log
+*.log.*
+logs/
+*.sqlite
+*.db
+*.mdb
+
+# ============================================
+# Temporary Files
+# ============================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.cache
+
+# ============================================
+# Test Results & Coverage
+# ============================================
+coverage/
+*.coveragexml
+test-results/
+*.pyc
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# ============================================
+# Secrets & Sensitive Data
+# ============================================
+# NEVER commit secrets
+.env
+.env.*
+*.pem
+*.key
+*.cert
+*.crt
+secrets/
+credentials/
+.secrets/
+
+# ============================================
+# Documentation Build Outputs
+# ============================================
+_docs/
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# ============================================
+# Claude Code Specific
+# ============================================
+.claude/session*.json
+.claude/cache/
+.claude/tmp/
+
+# ============================================
+# Node Modules (if any web UI)
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ============================================
+# Python (if any Python tools)
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv
